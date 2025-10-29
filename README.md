@@ -39,5 +39,5 @@ The MobileNet SSD model is trained on the **COCO dataset** and can detect the fo
 ## 🚀 How to Run
 1. Clone this repository:
    ```bash
-   git clone https://github.com/<your-username>/object-detection-python.git
+   git clone https://github.com/tejansree21/object-detection-python.git
    cd object-detection-python
